@@ -28,7 +28,7 @@
 
 - macOS（Apple Silicon / Intel 均可；开发验证环境为 Apple Silicon + 官方微信 4.2.2）
 - 系统自带 `/bin/bash`、`/usr/bin/plutil`、`/usr/bin/codesign`、`/usr/bin/tccutil`、`/usr/bin/trash` 等
-- `/Applications/WeChat.app` 已安装官方微信（需能通过 Team ID `5A4RE8SF68` 校验）
+- `/Applications/WeChat.app` 已安装官网版（Developer ID 签名）微信，且签名 Team ID 为腾讯的 `5A4RE8SF68`；App Store 版不支持
 - 当前用户对 `/Applications` 有写权限（首次运行可执行 `sudo chown -R "$(whoami)" /Applications`，**不要用 sudo 运行脚本本身**）
 
 ---
